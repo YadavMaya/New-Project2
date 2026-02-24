@@ -1,0 +1,276 @@
+#outer{
+   min-height: 300px;
+   width: 100%;
+  
+}
+#box{
+    height: 90px;
+    width: 100%;
+    background: blue;
+    padding-left: 5%;
+    box-sizing: border-box;
+}
+.x{
+    height: 90px;
+    width: 100%;
+   
+}
+.x1{
+    height: 90px;
+    width: 50%;
+    float: left;
+    padding-top: 20px;
+    box-sizing: border-box;
+}
+ul{
+    list-style-type: none;
+}
+ul li{
+    height: 20px;
+    width: 90px;
+    float: left;
+}
+.but{
+    height: 50px;
+    width: 150px;
+    transform: translateX(460px);
+    border-radius: 50px;
+    background: white;
+    border: none;
+}
+#box1{
+    height: 650px;
+    width: 100%;
+    background: url(s3.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding-top: 250PX;
+    box-sizing: border-box;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 3PX;
+   font-size: 20px;
+}
+#box2{
+    height: 350px;
+    width: 100%;
+    padding-left: 10%;
+    box-sizing: border-box;
+}
+.y{
+    height:300px;
+    width: 20%;
+    background: gainsboro;
+    float: left;
+    margin: 15px;
+    
+    text-align: center;
+    padding-top: 50px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+#box3{
+    height: 500px;
+    width: 100%;
+    padding-left: 10%;
+    box-sizing: border-box;
+}
+.one1 {
+    height: 500px;
+    width: 45%;
+    border:5px solid  darkturquoise;
+    float: left;
+    border-radius: 6px;
+
+}
+.one2{
+    height: 500px;
+    width: 45%;
+    padding-left: 50px;
+    box-sizing: border-box;
+    letter-spacing: 1px;
+    float: left;
+}
+#box4{
+    height: 250px;
+    width: 100%;
+    text-align: center;
+    padding-top: 30px;
+    box-sizing: border-box;
+    font-size: 20px;
+}
+#box5{
+    height: 650px;
+    width: 100%;
+    padding-left: 10%;
+    box-sizing: border-box;
+}
+.two{
+    height: 300px;
+    width: 90%;
+   
+}
+.two1{
+    height: 300px;
+    width: 31%;
+    margin: 10px;
+    background: rgb(225, 222, 222);
+    float: left;
+    text-align: center;
+}
+#box6{
+    height: 500px;
+    width:100%;
+    padding-left: 10%;
+    box-sizing: border-box;
+}
+.three1{
+    height: 500px;
+    width: 45%;
+    float: left;
+}
+.three2{
+    height: 495px;
+    width: 45%;
+    border: 5px solid  darkturquoise;
+    float: left;
+    border-radius: 5px;
+}
+.t{
+    height: 5px;
+    width: 500px;
+    background:  darkturquoise;
+}
+.t1{
+    height: 5px;
+    width: 520px;
+    background:  darkturquoise;
+}
+.t2{
+    height: 5px;
+    width: 540px;
+    background:  darkturquoise;
+}
+
+#box7{
+    height: 250px;
+    width: 100%;
+    text-align: center;
+    padding-top: 30px;
+    box-sizing: border-box;
+    font-size: 20px;
+    padding-left: 30px;
+}
+#box8{
+    height: 350px;
+    width: 100%;
+    padding-left: 10%;
+    box-sizing: border-box;
+}
+.y1{
+    height:300px;
+    width: 20%;
+    background: gainsboro;
+    float: left;
+    margin: 15px;
+    border-radius: 5px;
+   
+}
+#box9{
+    height: 200px;
+    width: 100%;
+    text-align: center;
+    
+    box-sizing: border-box;
+    font-size: 20px;
+    padding-left: 30px;
+}
+#box10{
+    height: 350px;
+    width: 100%;
+    padding-left: 10%;
+    box-sizing: border-box;
+}
+.four{
+    height: 350px;
+    width: 90%;
+   
+    box-shadow: 1px 0px 0px -3px;
+
+}
+.z{
+    height:330px ;
+    width: 31%;
+    background: gainsboro;
+    float: left;
+    padding-top: 30px;
+   padding-left: 90px;
+   border-radius: 5px;
+   box-sizing: border-box;
+    margin: 12px;
+}
+.som{
+   padding-left: 50px;
+}
+
+#box11{
+    height: 150px;
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 20px;
+    padding-left: 30px;
+}
+
+#box12{
+    height: 250px;
+    width: 100%;
+    padding-left: 10%;
+    box-sizing: border-box;
+}
+.four{
+    height: 250px;
+    width: 90%;
+}
+.z1{
+    height:250px ;
+    width: 31%;
+    background: rgba(186, 182, 191, 0.285);
+    float: left;
+    padding-top: 30px;
+   border-radius: 5px;
+    text-align: justify;
+   box-sizing: border-box;
+    margin: 12px;
+}
+.z2{
+    height:250px ;
+    width: 31%;
+    background: rgb(191, 182, 182);
+    float: left;
+    padding-top: 30px;
+    background: blue;
+    color: white;
+    text-align: justify;
+   border-radius: 5px;
+   box-sizing: border-box;
+    margin: 12px;
+}
+#footer{
+    height: 350px;
+    width: 100%;
+    background: black;
+    padding-left: 10%;
+    box-sizing: border-box;
+}
+.foot{
+    height: 350px;
+    width: 90%;
+}
+.p1{
+    height: 350px;
+    width: 22%;
+  color: white;
+    float: left;
+}
